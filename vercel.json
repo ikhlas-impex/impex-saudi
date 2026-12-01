@@ -1,4 +1,7 @@
 {
+  "redirects": [
+    { "source": "/wa", "destination": "https://wa.me/966541463161?text=shop", "permanent": false }
+  ],
   "rewrites": [
     { "source": "/admin", "destination": "/admin/index.html" },
     { "source": "/admin/(.*)", "destination": "/admin/index.html" },
